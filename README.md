@@ -18,7 +18,7 @@ Agrovision provides an integrated platform for crop monitoring, disease detectio
 - Sharepoint
 - Google drive
 
-## Data Pipeline" 
+## Data Pipeline 
 - "Gathering agricultural data from various sources like farmers, agronomists, and cooperatives," 
 - "Using Databricks to process, clean, and prepare the raw agricultural data," and 
 - "Storing the cleaned data securely in Snowflake for analytical use."
