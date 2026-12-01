@@ -1,6 +1,6 @@
 # Agrovision
 bash -lc cat > /mnt/data/edit.md <<'EOF'
-# Agrovision Nagpur - AI Operations Consultant Use Cases
+# Agrovision Nagpur 
 
 ## Overview
 Agrovision, promoted by Nitin Gadkari, provides a platform to showcase agricultural innovation, digital transformation, AI adoption, water management, and farmer enablement.
