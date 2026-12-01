@@ -1,0 +1,38 @@
+name: Prepare video for YouTube
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+
+      - name: Convert video
+        run: |
+          ffmpeg -y \
+            -i Agrovision_Storyboard_Video.mp4 \
+            -map 0:v:0 -map 0:a:0? \
+            -vf "scale=1920:1080:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p" \
+            -c:v libx264 -preset medium -crf 20 \
+            -c:a aac -b:a 192k \
+            -movflags +faststart \
+            youtube-ready.mp4
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-ready-video
+          path: youtube-ready.mp4
+          compression-level: 0
+          retention-days: 7
+          if-no-files-found: errorII*
