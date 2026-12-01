@@ -10,3 +10,10 @@ Agrovision provides an integrated platform for crop monitoring, disease detectio
 - Enable efficient water and input usage
 - Make agricultural intelligence accessible in local languages
 - Support data-driven planning across the agricultural supply chain
+
+### Technology Stack
+
+Databricks 
+Snowflake
+Sharepoint
+Google drive
