@@ -13,7 +13,7 @@ Agrovision provides an integrated platform for crop monitoring, disease detectio
 
 ### Technology Stack
 
--Databricks
--Snowflake
--Sharepoint
--Google drive
+- Databricks
+- Snowflake
+- Sharepoint
+- Google drive
